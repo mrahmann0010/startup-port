@@ -1,1 +1,35 @@
 @import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Playfair Display", serif;
+
+  /* Pine color palette */
+  --color-pine-50: #f0f5ed;
+  --color-pine-100: #dce9d4;
+  --color-pine-200: #b9d3a9;
+  --color-pine-300: #8fb87d;
+  --color-pine-400: #6a9e55;
+  --color-pine-500: #4d8038;
+  --color-pine-600: #3a6629;
+  --color-pine-700: #2c5020;
+  --color-pine-800: #1e3a16;
+  --color-pine-900: #13260e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-zinc-900 bg-white antialiased;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
